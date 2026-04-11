@@ -24,7 +24,7 @@ It uses **Gemini AI** for intelligent recommendations and is deployed on **Cloud
 ### 🏠 Home Interface
 
 <p align="center">
-  <img src="assets/screenshots/home.png" width="90%" />
+  <img src="ASSETS/home.png" width="90%" />
 </p>
 
 ---
@@ -32,7 +32,7 @@ It uses **Gemini AI** for intelligent recommendations and is deployed on **Cloud
 ### 🔐 Login Interface
 
 <p align="center">
-  <img src="assets/screenshots/login.png" width="80%" />
+  <img src="ASSETS/login.png" width="80%" />
 </p>
 
 ---
@@ -40,7 +40,7 @@ It uses **Gemini AI** for intelligent recommendations and is deployed on **Cloud
 ### 📊 Dashboard
 
 <p align="center">
-  <img src="assets/screenshots/dashboard.png" width="90%" />
+  <img src="ASSETS/dashboard.png" width="90%" />
 </p>
 
 ---
@@ -48,7 +48,7 @@ It uses **Gemini AI** for intelligent recommendations and is deployed on **Cloud
 ### 🧠 AI Recommendation / Chatbot
 
 <p align="center">
-  <img src="assets/screenshots/chatbot.png" width="90%" />
+  <img src="ASSETS/chatbot.png" width="90%" />
 </p>
 
 ---
@@ -56,7 +56,7 @@ It uses **Gemini AI** for intelligent recommendations and is deployed on **Cloud
 ### 📋 Aptitude Test
 
 <p align="center">
-  <img src="assets/screenshots/aptitude.png" width="90%" />
+  <img src="ASSETS/aptitude.png" width="90%" />
 </p>
 
 ---
